@@ -22,3 +22,14 @@ Let's try a block quote:
 `Code may be enfolded thus`
 
 #### Do level-4 headings exist? Yes.
+
+# Ah, the joy of tables!
+
+|col1|col2|col3|
+---|---|---
+|Entries can be of any length.|It doesn't matter whether the pipes line up.|I think...|
+
+|Tile ID|Location|Description|
+---|---|---
+|18SUJ|Washington, DC|Covers the capital city of the USA.|
+|10SEG|San Francisco, CA|Includes both the peninsula and large areas of open water.|
