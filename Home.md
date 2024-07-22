@@ -2,7 +2,14 @@
 
 Here is some text.
 
-## This is a level-2 heading.
+## Table of contents
+
+1. [Topic A](#topic-a)
+2. [Topic B](#topic-b)
+3. [Tables](#tables)
+4. [Image](#image)
+
+## Topic A
 
 More text :)
 
@@ -14,7 +21,7 @@ More text :)
 1. Numbered list item
 1. As above
 
-### And now, a level-3 heading!
+## Topic B
 
 Let's try a block quote:
 > So. You have heard how the spear-Danes...
@@ -23,7 +30,7 @@ Let's try a block quote:
 
 #### Do level-4 headings exist? Yes.
 
-# Ah, the joy of tables!
+# Tables
 
 |col1|col2|col3|
 ---|---|---
@@ -34,6 +41,6 @@ Let's try a block quote:
 |18SUJ|Washington, DC|Covers the capital city of the USA.|
 |10SEG|San Francisco, CA|Includes both the peninsula and large areas of open water.|
 
-## This is my dog.
+## Image
 
 ![image of a catahoula dog looking at the viewer](https://github.com/fdfoneill/markdown-practice/blob/main/IMG_8570.JPG)
