@@ -1,6 +1,6 @@
 # This is a level-1 heading.
 
-This is some text.
+Here is some text.
 
 ## This is a level-2 heading.
 
@@ -33,3 +33,7 @@ Let's try a block quote:
 ---|---|---
 |18SUJ|Washington, DC|Covers the capital city of the USA.|
 |10SEG|San Francisco, CA|Includes both the peninsula and large areas of open water.|
+
+## This is my dog.
+
+![image of a catahoula dog looking at the viewer](https://github.com/fdfoneill/markdown-practice/blob/main/IMG_8570.JPG)
