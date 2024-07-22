@@ -7,6 +7,7 @@ Here is some text.
 1. [Lists](#lists)
 2. [Special Text Forms](#special-text-forms)
 3. [Tables](#tables)
+3. [Video](#video)
 4. [Image](#image)
 
 ## Lists
@@ -47,11 +48,11 @@ Let's try a block quote:
 |18SUJ|Washington, DC|Covers the capital city of the USA.|
 |10SEG|San Francisco, CA|Includes both the peninsula and large areas of open water.|
 
-## Video (under construction)
+## Video
 
 <div align="left">
     <a href="https://www.youtube.com/watch?v=VMDdoBRQUN0">
-        <img src="https://img.youtube.com/vi/=VMDdoBRQUN0/o.jpg" style="width:100%">
+        <img src="https://img.youtube.com/vi/VMDdoBRQUN0/0.jpg" style="width:100%">
     </a>
 </div>
 
