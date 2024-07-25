@@ -63,5 +63,4 @@ _italics_
 [top](#table-of-contents)
 
 ![image of a catahoula dog looking at the viewer](https://github.com/fdfoneill/markdown-practice/blob/main/IMG_8570.JPG)
-
 _a picture of my dog_
