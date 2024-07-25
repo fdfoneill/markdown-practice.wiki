@@ -33,11 +33,9 @@ Let's try a block quote:
 
 `Code may be enfolded thus`
 
-_italics_
-
 **bold**
 
-#### Do level-4 headings exist? Yes.
+_italics_
 
 # Tables
 
